@@ -29,7 +29,4 @@ Prosty system rozproszony do pomiaru temperatury i wilgotności. Centrala (Raspb
 - DHT11
 - LED, buzzer
 - połączenie UART (TX/RX/GND)
-## Uruchomienie
-**Centrala:**
-```bash
-python3 receiver.py
+
