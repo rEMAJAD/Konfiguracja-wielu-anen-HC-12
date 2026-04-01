@@ -1,0 +1,1 @@
+# Konfiguracja-wielu-anen-HC-12
